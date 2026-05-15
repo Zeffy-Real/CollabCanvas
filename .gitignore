@@ -1,0 +1,8 @@
+node_modules/
+.next/
+dist/
+server/data/
+*.db
+*.db-journal
+.env
+.env.local
